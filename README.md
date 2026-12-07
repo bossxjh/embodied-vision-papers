@@ -1,8 +1,4 @@
-# Awesome Embodied Vision
-
-A reading list on visual perception, representation, and decision-making for embodied intelligence. Topics include robot manipulation, navigation, spatial reasoning, active perception, and visual memory.
-
-Contributions are welcome through pull requests. Please include the venue, year, and official paper, project, or code links.
+# Survey for Embodied Vision
 
 ## Contents
 
