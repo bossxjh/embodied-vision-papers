@@ -324,4 +324,3 @@ Contributions are welcome through pull requests. Please include the venue, year,
 - `CVPR 2018` [MapNet: An Allocentric Spatial Memory for Mapping Environments](https://openaccess.thecvf.com/content_cvpr_2018/html/Henriques_MapNet_An_Allocentric_CVPR_2018_paper.html) | [PDF](https://openaccess.thecvf.com/content_cvpr_2018/papers/Henriques_MapNet_An_Allocentric_CVPR_2018_paper.pdf)
 - `CVPR 2018` [Reward Learning From Narrated Demonstrations](https://openaccess.thecvf.com/content_cvpr_2018/html/Tung_Reward_Learning_From_CVPR_2018_paper.html) | [PDF](https://openaccess.thecvf.com/content_cvpr_2018/papers/Tung_Reward_Learning_From_CVPR_2018_paper.pdf)
 - `CVPR 2018` [Sim2Real Viewpoint Invariant Visual Servoing by Recurrent Control](https://openaccess.thecvf.com/content_cvpr_2018/html/Sadeghi_Sim2Real_Viewpoint_Invariant_CVPR_2018_paper.html) | [PDF](https://openaccess.thecvf.com/content_cvpr_2018/papers/Sadeghi_Sim2Real_Viewpoint_Invariant_CVPR_2018_paper.pdf)
-    
